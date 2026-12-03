@@ -1,0 +1,38 @@
+name: Bug report / 문제 신고
+description: Something does not work as expected / 의도대로 동작하지 않아요
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Reports here are **public**. Please do not include personal information, passwords or API keys.
+        이곳의 제보는 **모두에게 공개**됩니다. 개인 정보, 비밀번호, API 키는 적지 마세요.
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened? / 무슨 일이 있었나요?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect? / 무엇을 기대했나요?
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 재현 순서
+      placeholder: "1. ...\n2. ...\n3. ..."
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostic info / 진단 정보
+      description: In ROMNOOK, open Feedback and use "Report on GitHub" — this is filled in for you. / 앱의 Feedback에서 "GitHub에 제보하기"를 누르면 자동으로 채워집니다.
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy / 개인 정보
+      options:
+        - label: I did not include personal information, passwords or API keys. / 개인 정보, 비밀번호, API 키를 적지 않았습니다.
+          required: true
